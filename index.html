@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tower of Hell — Довідник та правила гри</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Tower of Hell — На головну">
+        <span class="logo-top">TOWER</span>
+        <span class="logo-mid">OF</span>
+        <span class="logo-bottom">HELL</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Головна навігація">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active">Правила</a></li>
+          <li><a href="catalog.html#items" class="nav-link">Предмети</a></li>
+          <li><a href="towers.html" class="nav-link">Тип веж</a></li>
+          <li><a href="catalog.html#mutators" class="nav-link">Мутатори</a></li>
+          <li><a href="https://www.tiktok.com/@elit3warrior" class="nav-link">Про автора</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content container">
+    <!-- Hero-секція -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-content">
+        <h1 id="hero-heading" class="hero-title">TOWER OF HELL</h1>
+        <h2 class="hero-subtitle">Довідник та гайд по грі</h2>
+        <p class="hero-description">
+          Дізнайся все про механіки, предмети магазину та секрети проходження
+          найскладніших веж у TOWER OF HELL.
+        </p>
+      </div>
+
+      <figure class="hero-media">
+        <!-- Стилізована ілюстрація ігрової арени з лазерами та спавном -->
+        <svg viewBox="0 0 420 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ілюстрація ігрового процесу Tower of Hell">
+          <rect width="420" height="340" fill="#12101c"/>
+          <!-- Стіни вежі -->
+          <path d="M40 0 H380 L350 210 H70 Z" fill="#1d1829"/>
+          <path d="M85 0 H335 L315 170 H105 Z" fill="#2c2338"/>
+          <!-- Платформа спавну -->
+          <ellipse cx="210" cy="255" rx="135" ry="68" fill="#cbd5e1"/>
+          <ellipse cx="210" cy="255" rx="115" ry="56" fill="#e2e8f0"/>
+          <ellipse cx="210" cy="255" rx="52" ry="26" fill="#38bdf8"/>
+          <circle cx="210" cy="252" r="16" fill="#ef4444"/>
+          <!-- Неонові лазерні блоки -->
+          <g transform="translate(55, 195) rotate(-18)">
+            <rect width="74" height="36" rx="4" fill="#1e293b" stroke="#f43f5e" stroke-width="2"/>
+            <rect x="6" y="8" width="62" height="6" fill="#fb7185"/>
+            <rect x="6" y="22" width="62" height="6" fill="#fb7185"/>
+          </g>
+          <g transform="translate(295, 175) rotate(18)">
+            <rect width="74" height="36" rx="4" fill="#1e293b" stroke="#f43f5e" stroke-width="2"/>
+            <rect x="6" y="8" width="62" height="6" fill="#fb7185"/>
+            <rect x="6" y="22" width="62" height="6" fill="#fb7185"/>
+          </g>
+          <!-- Напівпрозора червона лазерна сітка -->
+          <polygon points="125,215 295,205 275,270 145,270" fill="rgba(244, 63, 94, 0.22)" stroke="#f43f5e" stroke-width="1.5"/>
+        </svg>
+      </figure>
+    </section>
+
+    <!-- Секція: Головні правила -->
+    <section aria-labelledby="rules-heading">
+      <h2 id="rules-heading" class="section-title">Головні правила</h2>
+
+      <div class="rules-grid">
+        <!-- Картка 1: 8-12 хвилин -->
+        <article class="rule-card">
+          <div class="rule-icon">
+            <svg viewBox="0 0 80 80" width="76" height="76" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="40" cy="40" r="34" fill="#ffffff" stroke="#94a3b8" stroke-width="4"/>
+              <line x1="40" y1="40" x2="40" y2="18" stroke="#1e293b" stroke-width="3" stroke-linecap="round"/>
+              <line x1="40" y1="40" x2="54" y2="52" stroke="#1e293b" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>8-12 хвилин</h3>
+          <p>
+            Час на раунд. Встигни дійти до вершини, поки час не закінчився.
+          </p>
+        </article>
+
+        <!-- Картка 2: Без чекпоінтів -->
+        <article class="rule-card">
+          <div class="rule-icon">
+            <svg viewBox="0 0 80 80" width="76" height="76" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M40 10 C22 10 12 22 12 37 C12 46 17 53 24 57 L24 67 C24 69 26 70 28 70 L52 70 C54 70 56 69 56 67 L56 57 C63 53 68 46 68 37 C68 22 58 10 40 10 Z" fill="#f8fafc"/>
+              <circle cx="29" cy="39" r="7" fill="#05051F"/>
+              <circle cx="51" cy="39" r="7" fill="#05051F"/>
+              <polygon points="40,47 36,54 44,54" fill="#05051F"/>
+              <rect x="31" y="61" width="3" height="9" fill="#05051F"/>
+              <rect x="38.5" y="61" width="3" height="9" fill="#05051F"/>
+              <rect x="46" y="61" width="3" height="9" fill="#05051F"/>
+            </svg>
+          </div>
+          <h3>Без чекпоінтів</h3>
+          <p>
+            Одне життя. Будь-яка помилка повертає тебе на самий початок вежі.
+          </p>
+        </article>
+
+        <!-- Картка 3: Монети -->
+        <article class="rule-card">
+          <div class="rule-icon">
+            <svg viewBox="0 0 80 80" width="76" height="76" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="40" cy="40" r="34" fill="#94a3b8"/>
+              <circle cx="40" cy="40" r="27" fill="#cbd5e1"/>
+              <polygon points="40,21 45,33 58,34 48,43 51,56 40,49 29,56 32,43 22,34 35,33" fill="#f8fafc"/>
+              <circle cx="57" cy="23" r="2.5" fill="#ffffff"/>
+            </svg>
+          </div>
+          <h3>Монети</h3>
+          <p>
+            Валюта гри. Отримуй монети за проходження та витрачай їх у магазині.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Довідник «Tower of Hell» &copy; 2026 | Виконав: Захарюта Олександр, група 2-15</p>
+    </div>
+  </footer>
+
+</body>
+</html>
