@@ -1,0 +1,22 @@
+{
+  "tips": [
+    {
+      "id": 1,
+      "author": "ProParkour",
+      "tower": "Noob Tower",
+      "text": "Не поспішайте перед рухомими лазерами — краще почекати зайву секунду, ніж впасти на початок."
+    },
+    {
+      "id": 2,
+      "author": "Sasha4ik",
+      "tower": "Pro Tower",
+      "text": "Gravity coil (80 coins) — найкращий перший предмет для новачків."
+    },
+    {
+      "id": 3,
+      "author": "TowerMaster",
+      "tower": "The Tower Of Hell",
+      "text": "Тримайте камеру трохи зверху, щоб краще оцінювати відстань до краю платформи."
+    }
+  ]
+}
